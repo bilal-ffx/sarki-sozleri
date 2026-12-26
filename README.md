@@ -52,6 +52,10 @@ Sözleri bulmak için şarkı adı, sanatçı, albüm ve süre [LRCLIB](https://
 
 Spotify ile resmî bir bağlantısı yoktur. Sözler LRCLIB'den gelir, bu depoda şarkı sözü bulunmaz.
 
+## Lisans
+
+[MIT](LICENSE)
+
 ---
 
 Bilal Garanlı · [bilalgaranli.com](https://bilalgaranli.com)
