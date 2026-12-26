@@ -1,0 +1,10 @@
+name: Derle
+on: [push, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  derle:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: swiftc -O -parse-as-library -target "$(uname -m)-apple-macos13.0" Sources/main.swift -o SarkiSozleri
